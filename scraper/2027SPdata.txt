@@ -29,7 +29,7 @@ BIOT!!313!!A!!Molecular Biology!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!M Yousaf!!
 BIOT!!314!!A!!Bioenerg. & Metab!!3.00!!['T', 'R']!!12:30!!13:45!!A Khan!!SBLOCKS312!!None!!None!!None!!None!!35!!10
 BIOT!!408!!A!!Recomb. DNA Tech.!!4.00!!['M']!!14:00!!15:50!!M Imran!!SBLOCKS329!!SBLOCKS312!!['T', 'R']!!14:00!!15:15!!35!!0
 BIOT!!409!!A!!Food & Dairy Tech.!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!I Ul Haq!!SBLOCKS341!!None!!None!!None!!None!!35!!26
-BIOT!!411!!A!!Agri. Biotechnology!!3.00!!['T', 'R']!!12:30!!13:45!!M Irfan!!SBLOCKS321!!None!!None!!None!!None!!35!!9
+BIOT!!411!!A!!Agri. Biotechnology!!3.00!!['T', 'R']!!12:30!!13:45!!M Irfan!!SBLOCKS321!!None!!None!!None!!None!!35!!10
 BIOT!!412!!A!!Medi. Biotechnology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!N Asghar!!SBLOCKS341!!None!!None!!None!!None!!35!!24
 BIOT!!506!!A!!Biostatistics!!3.00!!['M', 'W']!!14:00!!15:15!!S Hanook!!SBLOCKS313!!None!!None!!None!!None!!25!!22
 BIOT!!511!!A!!JOURNAL CLUB!!2.00!!['W']!!09:00!!11:00!!Team!!SBLOCKS321!!None!!None!!None!!None!!25!!22
@@ -44,7 +44,7 @@ BUSN!!121!!E!!Microeconomics!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE328!!N
 BUSN!!121!!F!!Microeconomics!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!2
 BUSN!!121!!I!!Microeconomics!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!K AMAD!!EBLOCKE330!!None!!None!!None!!None!!35!!0
 BUSN!!121!!J!!Microeconomics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!0
-BUSN!!121!!K!!Microeconomics!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE330!!None!!None!!None!!None!!35!!16
+BUSN!!121!!K!!Microeconomics!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE330!!None!!None!!None!!None!!35!!15
 BUSN!!121!!L!!Microeconomics!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE331!!None!!None!!None!!None!!35!!30
 BUSN!!121!!M!!Microeconomics!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!0
 BUSN!!121!!N!!Microeconomics!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!20
@@ -56,7 +56,7 @@ BUSN!!160!!G!!Management Comm!!3.00!!['T', 'R']!!14:00!!15:15!!R John!!EBLOCKE33
 BUSN!!160!!K!!Management Comm!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!0
 BUSN!!160!!L!!Management Comm!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE330!!None!!None!!None!!None!!35!!0
 BUSN!!160!!M!!Management Comm!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!TBD!!EBLOCKE331!!None!!None!!None!!None!!35!!0
-BUSN!!160!!N!!Management Comm!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE213!!None!!None!!None!!None!!35!!2
+BUSN!!160!!N!!Management Comm!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE213!!None!!None!!None!!None!!35!!1
 BUSN!!170!!A!!Principles of Manage!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE332!!None!!None!!None!!None!!35!!25
 BUSN!!206!!A!!Mgt. Acc. & Control!!3.00!!['T', 'R']!!12:30!!13:45!!A George!!EBLOCKE344!!None!!None!!None!!None!!35!!0
 BUSN!!206!!B!!Mgt. Acc. & Control!!3.00!!['T', 'R']!!14:00!!15:15!!A George!!EBLOCKE344!!None!!None!!None!!None!!35!!0
@@ -67,25 +67,25 @@ BUSN!!206!!F!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!A Rashid
 BUSN!!206!!G!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Rashid!!EBLOCKE331!!None!!None!!None!!None!!35!!0
 BUSN!!206!!H!!Mgt. Acc. & Control!!3.00!!['T', 'R']!!14:00!!15:15!!TBD!!EBLOCKE328!!None!!None!!None!!None!!35!!13
 BUSN!!206!!I!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Ali Shah!!EBLOCKE332!!None!!None!!None!!None!!35!!21
-BUSN!!206!!J!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Ali Shah!!EBLOCKE343!!None!!None!!None!!None!!35!!22
+BUSN!!206!!J!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Ali Shah!!EBLOCKE343!!None!!None!!None!!None!!35!!21
 BUSN!!206!!K!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!TBD!!EBLOCKE331!!None!!None!!None!!None!!35!!28
 BUSN!!206!!L!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!A Ali Shah!!EBLOCKE331!!None!!None!!None!!None!!35!!30
 BUSN!!206!!M!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!M Rao!!EBLOCKE333!!None!!None!!None!!None!!35!!0
 BUSN!!206!!N!!Mgt. Acc. & Control!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE343!!None!!None!!None!!None!!35!!22
-BUSN!!220!!A!!Entrepreneurship!!2.00!!['M', 'W']!!09:00!!09:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!27
+BUSN!!220!!A!!Entrepreneurship!!2.00!!['M', 'W']!!09:00!!09:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!26
 BUSN!!220!!B!!Entrepreneurship!!2.00!!['M', 'W']!!10:00!!10:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!2
 BUSN!!220!!C!!Entrepreneurship!!2.00!!['M', 'W']!!11:00!!11:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!0
-BUSN!!220!!D!!Entrepreneurship!!2.00!!['M', 'W']!!12:00!!12:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!2
+BUSN!!220!!D!!Entrepreneurship!!2.00!!['M', 'W']!!12:00!!12:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!3
 BUSN!!220!!E!!Entrepreneurship!!2.00!!['T', 'R']!!08:00!!08:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!33
 BUSN!!220!!F!!Entrepreneurship!!2.00!!['M', 'W']!!08:00!!08:50!!TBD!!EBLOCKE347!!None!!None!!None!!None!!35!!34
 BUSN!!220!!G!!Entrepreneurship!!2.00!!['M', 'W']!!15:00!!15:50!!TBD!!EBLOCKE240!!None!!None!!None!!None!!30!!20
-BUSN!!220!!H!!Entrepreneurship!!2.00!!['M', 'W']!!16:00!!16:50!!TBD!!EBLOCKE240!!None!!None!!None!!None!!30!!26
+BUSN!!220!!H!!Entrepreneurship!!2.00!!['M', 'W']!!16:00!!16:50!!TBD!!EBLOCKE240!!None!!None!!None!!None!!30!!25
 BUSN!!220!!I!!Entrepreneurship!!2.00!!['T', 'R']!!16:00!!16:50!!TBD!!EBLOCKE242!!None!!None!!None!!None!!30!!6
 BUSN!!225!!A!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE344!!None!!None!!None!!None!!35!!0
 BUSN!!225!!B!!Econ Appl for Busn!!3.00!!['T', 'R']!!14:00!!15:15!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!20
 BUSN!!225!!C!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!TBD!!EBLOCKE343!!None!!None!!None!!None!!35!!0
 BUSN!!225!!D!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!M Habib!!EBLOCKE332!!None!!None!!None!!None!!35!!0
-BUSN!!225!!E!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE330!!None!!None!!None!!None!!35!!21
+BUSN!!225!!E!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE330!!None!!None!!None!!None!!35!!20
 BUSN!!225!!F!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE333!!None!!None!!None!!None!!35!!29
 BUSN!!225!!G!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!TBD!!EBLOCKE332!!None!!None!!None!!None!!35!!30
 BUSN!!225!!H!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!28
@@ -96,7 +96,7 @@ BUSN!!225!!L!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!U Sharif!
 BUSN!!225!!M!!Econ Appl for Busn!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!U Sharif!!EBLOCKE333!!None!!None!!None!!None!!35!!0
 BUSN!!225!!N!!Econ Appl for Busn!!3.00!!['T', 'R']!!14:00!!15:15!!TBD!!EBLOCKE332!!None!!None!!None!!None!!35!!22
 BUSN!!250!!A!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!15:30!!16:45!!A Chughtai!!EBLOCKE331!!None!!None!!None!!None!!35!!29
-BUSN!!250!!B!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!14:00!!15:15!!A Chughtai!!EBLOCKE331!!None!!None!!None!!None!!35!!28
+BUSN!!250!!B!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!14:00!!15:15!!A Chughtai!!EBLOCKE331!!None!!None!!None!!None!!35!!27
 BUSN!!250!!C!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!11:00!!12:15!!A Fateh!!EBLOCKE328!!None!!None!!None!!None!!35!!9
 BUSN!!250!!D!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!14:00!!15:15!!A Fateh!!EBLOCKE346!!None!!None!!None!!None!!35!!31
 BUSN!!250!!E!!Indiv & Grp Dynamics!!3.00!!['T', 'R']!!15:30!!16:45!!A Fateh!!EBLOCKE346!!None!!None!!None!!None!!35!!34
@@ -144,8 +144,8 @@ BUSN!!453!!A!!Change Management!!3.00!!['T', 'R']!!11:00!!12:15!!F Tasneem!!EBLO
 BUSN!!460!!A!!Business Law!!3.00!!['T', 'R']!!11:00!!12:15!!Naumaan Ch!!EBLOCKE343!!None!!None!!None!!None!!35!!0
 BUSN!!469!!A!!Project Mang Proc!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE343!!None!!None!!None!!None!!35!!0
 BUSN!!469!!B!!Project Mang Proc!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!I yusuf!!EBLOCKE213!!None!!None!!None!!None!!35!!24
-BUSN!!480!!A!!Marketing Research!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE222!!None!!None!!None!!None!!35!!32
-BUSN!!484!!A!!Brand Management!!3.00!!['T', 'R']!!15:30!!16:45!!M Q Khan!!EBLOCKE240!!None!!None!!None!!None!!30!!5
+BUSN!!480!!A!!Marketing Research!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE222!!None!!None!!None!!None!!35!!31
+BUSN!!484!!A!!Brand Management!!3.00!!['T', 'R']!!15:30!!16:45!!M Q Khan!!EBLOCKE240!!None!!None!!None!!None!!30!!3
 BUSN!!484!!B!!Brand Management!!3.00!!['T', 'R']!!11:00!!12:15!!M Q Khan!!EBLOCKE240!!None!!None!!None!!None!!30!!0
 BUSN!!484!!C!!Brand Management!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!U Javaid!!EBLOCKE331!!None!!None!!None!!None!!35!!0
 BUSN!!484!!D!!Brand Management!!3.00!!['T', 'R']!!15:30!!16:45!!TBD!!EBLOCKE332!!None!!None!!None!!None!!35!!0
@@ -156,8 +156,8 @@ BUSN!!490!!C!!Analysis of Institutions!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!Q Z
 BUSN!!490!!D!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE344!!None!!None!!None!!None!!35!!2
 BUSN!!490!!E!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!4
 BUSN!!490!!F!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!20
-BUSN!!490!!G!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE346!!None!!None!!None!!None!!35!!2
-BUSN!!490!!H!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!31
+BUSN!!490!!G!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE346!!None!!None!!None!!None!!35!!1
+BUSN!!490!!H!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE345!!None!!None!!None!!None!!35!!30
 BUSN!!490!!I!!Analysis of Inst!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE213!!None!!None!!None!!None!!35!!7
 BUSN!!498!!A!!Business Strategy!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!B Usman!!EBLOCKE330!!None!!None!!None!!None!!35!!0
 BUSN!!498!!B!!Business Strategy!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!B Usman!!EBLOCKE346!!None!!None!!None!!None!!35!!0
@@ -185,9 +185,9 @@ BUSN!!670!!A!!NEW PRODUCT DEVT!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE324!
 BUSN!!692!!A!!LEAD, CHANGE&STRAT2!!3.00!!['T', 'R']!!14:00!!15:15!!W Khan!!EBLOCKE323!!None!!None!!None!!None!!35!!32
 BUSN!!695!!A!!MGMT NEGOTIATION!!3.00!!['M', 'W']!!11:30!!12:45!!I Ahmed!!EBLOCKE323!!None!!None!!None!!None!!35!!32
 CHEM!!100!!A!!Intro. to Chemistry!!3.00!!['M', 'W']!!09:00!!09:50!!M Asghar!!SBLOCKS210!!SBLOCKS148!!['W']!!11:00!!12:50!!35!!0
-CHEM!!100!!B!!Intro. to Chemistry!!3.00!!['M']!!11:00!!12:50!!M Rashida!!SBLOCKS148!!SBLOCKS210!!['T', 'R']!!09:30!!10:20!!35!!1
+CHEM!!100!!B!!Intro. to Chemistry!!3.00!!['M']!!11:00!!12:50!!M Rashida!!SBLOCKS148!!SBLOCKS210!!['T', 'R']!!09:30!!10:20!!35!!0
 CHEM!!100!!D!!Intro. to Chemistry!!3.00!!['M']!!09:00!!09:50!!M Qamar!!SBLOCKS212!!SBLOCKS148!!['F']!!14:00!!15:50!!35!!0
-CHEM!!150!!A!!Intro. Inorg. Chem!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!S Azeem!!SBLOCKS210!!SBLOCKS138!!['F']!!11:00!!12:50!!35!!7
+CHEM!!150!!A!!Intro. Inorg. Chem!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!S Azeem!!SBLOCKS115!!SBLOCKS138!!['F']!!11:00!!12:50!!35!!7
 CHEM!!150!!B!!Intro. Inorg. Chem!!4.00!!['M', 'W', 'F']!!12:00!!12:50!!M Rashida!!SBLOCKS210!!SBLOCKS138!!['W']!!14:00!!15:50!!35!!25
 CHEM!!150!!C!!Intro. Inorg. Chem!!4.00!!['T', 'R']!!12:30!!13:45!!H Abid!!SBLOCKS212!!SBLOCKS138!!['F']!!09:00!!10:50!!35!!15
 CHEM!!160!!A!!Intro. Org Biochem!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!S Jelani!!SBLOCKS212!!SBLOCKS135!!['M']!!11:00!!12:50!!25!!12
@@ -196,20 +196,20 @@ CHEM!!170!!A!!Inro. Physical Chem!!4.00!!['M', 'W', 'F']!!12:00!!12:50!!A Hussai
 CHEM!!250!!A!!Chem Main Groups!!4.00!!['T', 'R']!!09:30!!10:45!!M Iqbal!!SBLOCKS213!!SBLOCKS138!!['R']!!14:00!!15:50!!35!!29
 CHEM!!261!!A!!Organic Chemistry I!!4.00!!['M', 'W', 'F']!!15:00!!15:50!!M Abbas!!SBLOCKS210!!SBLOCKS135!!['W']!!11:00!!12:50!!35!!28
 CHEM!!270!!A!!Thermodyna Equilib!!4.00!!['M', 'W', 'F']!!11:00!!11:50!!A Hussain!!SBLOCKS210!!SBLOCKS148!!['T']!!09:00!!10:50!!35!!32
-CHEM!!311!!A!!Fund Analy. Chem!!4.00!!['T', 'R']!!11:00!!12:15!!S Azeem!!SBLOCKS213!!SBLOCKS138!!['W']!!11:00!!12:50!!25!!13
+CHEM!!311!!A!!Fund Analy. Chem!!4.00!!['T', 'R']!!11:00!!12:15!!S Azeem!!SBLOCKS112!!SBLOCKS138!!['W']!!11:00!!12:50!!25!!13
 CHEM!!320!!A!!Industrial Chem!!4.00!!['M']!!11:00!!12:50!!H Abid!!SBLOCKS138!!SBLOCKS210!!['T', 'R']!!14:00!!15:15!!25!!23
 CHEM!!330!!A!!Biochemistry!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!D Ahmed!!SBLOCKS212!!SBLOCKS135!!['T']!!14:00!!15:50!!25!!21
 CHEM!!361!!A!!Organic Chem II!!4.00!!['T', 'R']!!12:30!!13:45!!S Jelani!!SBLOCKS213!!SBLOCKS135!!['F']!!11:00!!12:50!!35!!35
 CHEM!!462!!A!!Spectroscopy of Orga!!4.00!!['M', 'W', 'F']!!14:00!!14:50!!M Abbas!!SBLOCKS210!!SBLOCKS135!!['R']!!14:00!!15:50!!35!!34
-CHEM!!473!!A!!Surf, Sld Stat Chem!!4.00!!['M', 'W', 'F']!!08:00!!08:50!!A Hussain!!SBLOCKS212!!SBLOCKS148!!['R']!!09:00!!11:00!!35!!29
+CHEM!!473!!A!!Surf, Sld Stat Chem!!4.00!!['M', 'W', 'F']!!08:00!!08:50!!A Hussain!!SBLOCKS212!!SBLOCKS148!!['R']!!09:00!!11:00!!35!!28
 CHEM!!499A!!A!!Research Project!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Azeem!!TBDTBD!!None!!None!!None!!None!!35!!35
 CHEM!!499B!!A!!Research Project!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Azeem!!TBDTBD!!None!!None!!None!!None!!35!!34
 CHEM!!520!!A!!Thermal Method of A.!!3.00!!['M', 'W']!!15:30!!16:45!!M Asghar!!SBLOCKS126!!None!!None!!None!!None!!35!!35
-CHEM!!524!!A!!IN ELEC SPECTROSCOPY!!3.00!!['T', 'R']!!17:00!!18:15!!M Iqbal!!SBLOCKS210!!None!!None!!None!!None!!35!!35
+CHEM!!524!!A!!IN ELEC SPECTROSCOPY!!3.00!!['T', 'R']!!17:00!!18:15!!M Iqbal!!SBLOCKS412!!None!!None!!None!!None!!35!!35
 CHEM!!542!!A!!Org. Spectroscopy!!3.00!!['M', 'W']!!14:00!!15:15!!D Ahmed!!SBLOCKS126!!None!!None!!None!!None!!35!!35
 CHEM!!546!!A!!NatProd Techniques!!3.00!!['T', 'R']!!14:00!!15:15!!S Jelani!!SBLOCKS213!!None!!None!!None!!None!!35!!35
 CHEM!!549!!A!!Biomolecules S&F.!!3.00!!['T', 'R']!!15:30!!16:45!!M Rashida!!SBLOCKS210!!None!!None!!None!!None!!35!!35
-CHEM!!563!!A!!Mathematics for Chem!!3.00!!['M', 'W']!!17:00!!18:15!!M Qamar!!SBLOCKS126!!None!!None!!None!!None!!35!!35
+CHEM!!563!!A!!Mathematics for Chem!!3.00!!['M', 'W']!!17:00!!18:15!!M Qamar!!SBLOCKS412!!None!!None!!None!!None!!35!!35
 CHEM!!696!!A!!Research Seminars!!2.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Azeem!!TBDTBD!!None!!None!!None!!None!!25!!17
 CHEM!!699A!!A!!Research Thesis!!7.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!Team!!TBDTBD!!None!!None!!None!!None!!25!!25
 CHEM!!699B!!A!!Research Thesis!!7.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Azeem!!TBDTBD!!None!!None!!None!!None!!35!!29
@@ -284,10 +284,10 @@ CPPG!!726!!A!!Climate Change and Food Security!!3.00!!['M']!!17:00!!20:00!!TBD!!
 CPPG!!727!!A!!Inter. of South Asia!!3.00!!['T']!!17:00!!20:00!!N Khokhar!!EBLOCKE024!!None!!None!!None!!None!!30!!28
 CRIM!!201!!A!!Sociological Researc!!3.00!!['T', 'R']!!15:30!!16:45!!T Fatima!!EBLOCKE104!!None!!None!!None!!None!!5!!0
 CRIM!!220!!A!!Intro. to Crimnology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!A Azeem!!SBLOCKS007!!None!!None!!None!!None!!5!!1
-CRIM!!310!!A!!Penology and Prison!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!M Ali!!SBLOCKS008!!None!!None!!None!!None!!35!!15
+CRIM!!310!!A!!Penology and Prison!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!M Ali!!SBLOCKS008!!None!!None!!None!!None!!35!!14
 CRIM!!460!!A!!Comparative Criminal!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!M Ali!!EBLOCKE214!!None!!None!!None!!None!!35!!27
 CRST!!151!!A!!Intro to Chris. Thou!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!R Wetmore!!EBLOCKE243!!None!!None!!None!!None!!35!!26
-CRST!!151!!B!!Intro to Chris. Thou!!3.00!!['T', 'R']!!11:00!!12:15!!R Wetmore!!EBLOCKE243!!None!!None!!None!!None!!35!!6
+CRST!!151!!B!!Intro to Chris. Thou!!3.00!!['T', 'R']!!11:00!!12:15!!R Wetmore!!EBLOCKE243!!None!!None!!None!!None!!35!!3
 CRST!!152!!C!!Christian Ethics!!2.00!!['M', 'W']!!11:00!!11:50!!D Ephraim!!EBLOCKE243!!None!!None!!None!!None!!35!!0
 CRST!!155!!A!!Interpret the Bible!!3.00!!['T', 'R']!!09:30!!10:45!!K Pervaiz!!EBLOCKE243!!None!!None!!None!!None!!35!!0
 CRST!!211!!A!!Applied Theology 1!!1.00!!['M']!!12:00!!12:50!!R Wetmore!!EBLOCKE243!!None!!None!!None!!None!!35!!22
@@ -296,13 +296,13 @@ CRST!!213!!A!!Applied Theology 7:Family!!1.00!!['F']!!12:00!!12:50!!TBD!!EBLOCKE
 CRST!!232!!A!!Biblical Hebrew 2!!3.00!!['T', 'R']!!17:00!!18:15!!D Lanz!!EBLOCKE243!!None!!None!!None!!None!!35!!32
 CRST!!272!!A!!New Test. Greek 2!!3.00!!['T', 'R']!!15:30!!16:45!!Z West!!EBLOCKE243!!None!!None!!None!!None!!35!!30
 CRST!!332!!A!!Biblical Hebrew 4!!3.00!!['T', 'R']!!15:30!!16:45!!D Lanz!!XBLOCKX002!!None!!None!!None!!None!!35!!35
-CRST!!372!!A!!New Testament Grk 4!!3.00!!['M', 'W']!!15:30!!16:45!!W Davey!!XBLOCKX002!!None!!None!!None!!None!!35!!35
+CRST!!372!!A!!New Testament Grk 4!!3.00!!['M', 'W']!!15:30!!16:45!!W Davey!!XBLOCKX002!!None!!None!!None!!None!!35!!34
 CRST!!381!!A!!Old Testament II!!3.00!!['T', 'R']!!08:00!!09:15!!D Ephraim!!EBLOCKE243!!None!!None!!None!!None!!35!!22
 CRST!!413!!A!!Applied Theology 9: The Mission!!1.00!!['F']!!12:00!!12:50!!R Wetmore!!XBLOCKX002!!None!!None!!None!!None!!24!!22
 CRST!!425!!A!!Hebrew Reading!!3.00!!['T', 'R']!!17:00!!18:15!!Z West!!XBLOCKX002!!None!!None!!None!!None!!35!!35
 CRST!!445!!A!!Greek Reading!!3.00!!['M', 'W']!!17:00!!18:15!!K Pervaiz!!XBLOCKX002!!None!!None!!None!!None!!35!!35
 CRST!!471E!!A!!New Testament Book Study!!3.00!!['T', 'R']!!12:30!!13:45!!D Ephraim!!EBLOCKE243!!None!!None!!None!!None!!35!!27
-CRST!!498!!A!!Christian Capstone!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!D Ephraim!!XBLOCKX002!!None!!None!!None!!None!!35!!33
+CRST!!498!!A!!Christian Capstone!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!D Ephraim!!XBLOCKX002!!None!!None!!None!!None!!35!!32
 CRST!!535B!!A!!Hebrew Exegesis Ezek!!3.00!!['W']!!15:00!!18:00!!D Lanz!!XBLOCKX018!!None!!None!!None!!None!!35!!35
 CRST!!565A!!A!!New Test.Theol.Theme!!3.00!!['T']!!15:00!!18:00!!W Davey!!XBLOCKX019!!None!!None!!None!!None!!25!!25
 CRST!!575A!!A!!NTGreek Exegsis:Romans!!3.00!!['R']!!15:00!!18:00!!W Davey!!XBLOCKX019!!None!!None!!None!!None!!35!!35
@@ -322,13 +322,13 @@ CSCS!!202!!B!!Comp Linear Algeb!!3.00!!['T', 'R']!!11:00!!12:15!!F Ibraheem!!SBL
 CSCS!!203!!A!!Differential Equatio!!3.00!!['T', 'R']!!09:30!!10:45!!W Hussain!!SBLOCKS413!!None!!None!!None!!None!!35!!0
 CSCS!!203!!B!!Diffential Equation!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!B Haq!!SBLOCKS410!!None!!None!!None!!None!!35!!30
 CSCS!!291!!A!!Introduction to C/C+!!3.00!!['M', 'F']!!14:00!!15:50!!TBD!!SBLOCKS120!!None!!None!!None!!None!!35!!29
-CSCS!!313!!A!!Software Requir Eng!!3.00!!['T', 'R']!!14:00!!15:15!!S Toor!!SBLOCKS317!!None!!None!!None!!None!!35!!20
+CSCS!!313!!A!!Software Requir Eng!!3.00!!['T', 'R']!!14:00!!15:15!!S Toor!!SBLOCKS317!!None!!None!!None!!None!!35!!19
 CSCS!!320!!A!!Numerical Computing!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!N Shahid!!SBLOCKS412!!None!!None!!None!!None!!35!!25
 CSCS!!320!!B!!Numerical Computing!!3.00!!['T', 'R']!!09:30!!10:45!!A Nadeem!!SBLOCKS317!!None!!None!!None!!None!!35!!0
 CSCS!!321!!A!!Cyber Security!!3.00!!['M', 'W']!!09:00!!10:50!!M Butt!!SBLOCKS218!!None!!None!!None!!None!!35!!20
 CSCS!!342!!A!!Web Application Deve!!3.00!!['M', 'W']!!08:00!!09:50!!A Yousaf!!SBLOCKS320!!None!!None!!None!!None!!35!!8
-CSCS!!363!!A!!Generative AI!!3.00!!['M', 'W']!!12:00!!12:50!!Q Quraishi!!SBLOCKS316!!SBLOCKS215!!['F']!!12:00!!12:50!!35!!25
-CSCS!!363!!B!!Generative AI!!3.00!!['T', 'R']!!11:00!!12:15!!M Butt!!SBLOCKS316!!None!!None!!None!!None!!35!!0
+CSCS!!363!!A!!Generative AI!!3.00!!['M', 'W']!!12:00!!12:50!!Q Quraishi!!SBLOCKS316!!SBLOCKS215!!['F']!!12:00!!12:50!!35!!23
+CSCS!!363!!B!!Generative AI!!3.00!!['T', 'R']!!11:00!!12:15!!M Butt!!SBLOCKS316!!None!!None!!None!!None!!35!!1
 CSCS!!366!!A!!Into.to Nat Language!!3.00!!['T', 'R']!!14:00!!15:15!!A Khanum!!SBLOCKS216!!None!!None!!None!!None!!35!!8
 CSCS!!367!!A!!Blockchain tech.&app!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!S Qureshi!!SBLOCKS316!!None!!None!!None!!None!!35!!28
 CSCS!!403!!A!!Graph Theory!!3.00!!['T', 'R']!!11:00!!12:15!!A Qureshi!!SBLOCKS212!!None!!None!!None!!None!!20!!0
@@ -350,7 +350,7 @@ DATA!!102!!A!!Prob & Prob Distribu!!3.00!!['T', 'R']!!14:00!!15:15!!S Bashir!!SB
 DATA!!102!!B!!Prob & Prob Distribu!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!S Ayub!!SBLOCKS421!!None!!None!!None!!None!!15!!0
 DATA!!102!!C!!Prob & Prob Distribu!!3.00!!['T', 'R']!!09:30!!10:45!!S Ayub!!SBLOCKS420!!None!!None!!None!!None!!15!!0
 DATA!!104!!A!!Calculus 1!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Malik!!SBLOCKS410!!None!!None!!None!!None!!15!!1
-DATA!!104!!B!!Calculus 1!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!N Shahid!!SBLOCKS412!!None!!None!!None!!None!!5!!0
+DATA!!104!!B!!Calculus 1!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!N Shahid!!SBLOCKS412!!None!!None!!None!!None!!5!!1
 DATA!!104!!C!!Calculus 1!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!F Ibraheem!!SBLOCKS312!!None!!None!!None!!None!!5!!2
 DATA!!201!!A!!Statistical Inferenc!!3.00!!['T', 'R']!!11:00!!12:15!!M Mughal!!SBLOCKS425!!None!!None!!None!!None!!35!!0
 DATA!!202!!A!!Python for Data Anal!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Sarwar!!SBLOCKS420!!None!!None!!None!!None!!35!!0
@@ -360,7 +360,7 @@ DATA!!206!!B!!Fundamentals of Data!!3.00!!['T', 'R']!!11:00!!12:15!!S Bashir!!SB
 DATA!!206!!C!!Fundamentals of Data!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!I Naqvi!!SBLOCKS420!!None!!None!!None!!None!!15!!0
 DATA!!206!!D!!Fundamentals of Data!!3.00!!['T', 'R']!!12:30!!13:45!!S Hanook!!SBLOCKS421!!None!!None!!None!!None!!15!!0
 DATA!!207!!A!!Business Analytics!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!M Mughal!!SBLOCKS420!!None!!None!!None!!None!!20!!0
-DATA!!207!!B!!Business Analytics!!3.00!!['T', 'R']!!12:30!!13:45!!S Ayub!!SBLOCKS425!!None!!None!!None!!None!!35!!0
+DATA!!207!!B!!Business Analytics!!3.00!!['T', 'R']!!12:30!!13:45!!S Ayub!!SBLOCKS425!!None!!None!!None!!None!!35!!1
 DATA!!303!!A!!Regression Analysis!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!SBLOCKS425!!None!!None!!None!!None!!20!!11
 DATA!!305!!A!!Spatial Analytics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!N Mushtaq!!SBLOCKS420!!None!!None!!None!!None!!35!!27
 DATA!!317!!A!!Data Visualization!!3.00!!['T', 'R']!!14:00!!15:15!!I Naqvi!!SBLOCKS416!!None!!None!!None!!None!!15!!8
@@ -368,39 +368,39 @@ DATA!!317!!B!!Data Visualization!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!S Samuel!
 DATA!!414!!A!!Machine Learning!!3.00!!['T', 'R']!!09:30!!10:45!!N Mushtaq!!SBLOCKS416!!None!!None!!None!!None!!15!!14
 DATA!!414!!B!!Machine Learning!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Bashir!!SBLOCKS421!!None!!None!!None!!None!!15!!11
 ECON!!100!!B!!Principles of Econom!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!T Ahmed!!EBLOCKE202!!None!!None!!None!!None!!35!!0
-ECON!!100!!E!!Principles of Econom!!3.00!!['T', 'R']!!08:00!!09:15!!M Noor!!EBLOCKE205!!None!!None!!None!!None!!35!!0
+ECON!!100!!E!!Principles of Econom!!3.00!!['T', 'R']!!08:00!!09:15!!M Noor!!EBLOCKE205!!None!!None!!None!!None!!35!!1
 ECON!!100!!H!!Principles of Econom!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLOCKE203!!None!!None!!None!!None!!35!!0
 ECON!!100!!L!!Principles of Econom!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!M Bhatti!!EBLOCKE204!!None!!None!!None!!None!!35!!0
 ECON!!101!!A!!Prin. of Microeconomics!!3.00!!['T', 'R']!!14:00!!15:15!!A Anwar!!EBLOCKE203!!None!!None!!None!!None!!35!!9
 ECON!!101!!B!!Prin. of Microeconomics!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!T Ahmed!!EBLOCKE205!!None!!None!!None!!None!!35!!0
-ECON!!101!!C!!Prin. of Microeconomics!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!H Ahsan!!EBLOCKE204!!None!!None!!None!!None!!35!!10
+ECON!!101!!C!!Prin. of Microeconomics!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!H Ahsan!!EBLOCKE204!!None!!None!!None!!None!!35!!9
 ECON!!102!!A!!Principles of Macroeconomics!!3.00!!['T', 'R']!!14:00!!15:15!!Z Manzoor!!EBLOCKE204!!None!!None!!None!!None!!35!!10
 ECON!!102!!B!!Principles of Macroeconomics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!T Numan!!EBLOCKE203!!None!!None!!None!!None!!35!!31
-ECON!!102!!C!!Principles of Macroeconomics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!N Ishtiaq!!EBLOCKE202!!None!!None!!None!!None!!35!!32
-ECON!!102!!D!!Principles of Macroeconomics!!3.00!!['T', 'R']!!11:00!!12:15!!N Ishtiaq!!EBLOCKE202!!None!!None!!None!!None!!35!!26
+ECON!!102!!C!!Principles of Macroeconomics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!N Ishtiaq!!EBLOCKE202!!None!!None!!None!!None!!35!!31
+ECON!!102!!D!!Principles of Macroeconomics!!3.00!!['T', 'R']!!11:00!!12:15!!N Ishtiaq!!EBLOCKE202!!None!!None!!None!!None!!35!!25
 ECON!!103!!A!!Mathematics for Econ!!3.00!!['T', 'R']!!11:00!!12:15!!H Ahsan!!EBLOCKE205!!None!!None!!None!!None!!35!!27
 ECON!!103!!B!!Mathematics for Econ!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!H Ahsan!!EBLOCKE203!!None!!None!!None!!None!!35!!32
 ECON!!103!!C!!Mathematics for Econ!!3.00!!['T', 'R']!!11:00!!12:15!!Z Iqbal!!EBLOCKE204!!None!!None!!None!!None!!35!!14
 ECON!!201!!A!!Intermediate Microeconomics!!3.00!!['T', 'R']!!12:30!!13:45!!A Anwar!!EBLOCKE203!!None!!None!!None!!None!!35!!14
-ECON!!201!!B!!Intermediate Microeconomics!!3.00!!['T', 'R']!!12:30!!13:45!!T Ahmed!!EBLOCKE041!!None!!None!!None!!None!!35!!17
-ECON!!202!!A!!Intermediate Macroeconomics!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!M Ayyubi!!EBLOCKE203!!None!!None!!None!!None!!35!!16
-ECON!!202!!B!!Intermediate Macroeconomics!!3.00!!['T', 'R']!!15:30!!16:45!!Z Manzoor!!EBLOCKE039!!None!!None!!None!!None!!35!!22
-ECON!!203!!A!!Statistics for Econ.!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Jalil!!EBLOCKE202!!None!!None!!None!!None!!35!!30
+ECON!!201!!B!!Intermediate Microeconomics!!3.00!!['T', 'R']!!12:30!!13:45!!T Ahmed!!EBLOCKE041!!None!!None!!None!!None!!35!!16
+ECON!!202!!A!!Intermediate Macroeconomics!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!M Ayyubi!!EBLOCKE203!!None!!None!!None!!None!!35!!15
+ECON!!202!!B!!Intermediate Macroeconomics!!3.00!!['T', 'R']!!15:30!!16:45!!Z Manzoor!!EBLOCKE039!!None!!None!!None!!None!!35!!21
+ECON!!203!!A!!Statistics for Econ.!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Jalil!!EBLOCKE202!!None!!None!!None!!None!!35!!31
 ECON!!203!!B!!Statistics for Econ.!!3.00!!['T', 'R']!!09:30!!10:45!!Z Iqbal!!EBLOCKE204!!None!!None!!None!!None!!35!!10
-ECON!!206!!A!!Banking and Finance!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!N Ishtiaq!!EBLOCKE205!!None!!None!!None!!None!!35!!31
+ECON!!206!!A!!Banking and Finance!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!N Ishtiaq!!EBLOCKE205!!None!!None!!None!!None!!35!!32
 ECON!!206!!B!!Banking and Finance!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!N Ishtiaq!!EBLOCKE202!!None!!None!!None!!None!!35!!21
-ECON!!210!!A!!Population Economics!!3.00!!['T', 'R']!!08:00!!09:15!!R Ahmed!!EBLOCKE204!!None!!None!!None!!None!!35!!28
-ECON!!210!!B!!Population Economics!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!R Ahmed!!EBLOCKE205!!None!!None!!None!!None!!35!!17
+ECON!!210!!A!!Population Economics!!3.00!!['T', 'R']!!08:00!!09:15!!R Ahmed!!EBLOCKE204!!None!!None!!None!!None!!35!!27
+ECON!!210!!B!!Population Economics!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!R Ahmed!!EBLOCKE205!!None!!None!!None!!None!!35!!16
 ECON!!300!!A!!Fundam. of Econometr!!3.00!!['T', 'R']!!09:30!!10:45!!M Bhatti!!EBLOCKE205!!None!!None!!None!!None!!35!!20
-ECON!!300!!B!!Fundam. of Econometr!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!U Hanif!!EBLOCKE041!!None!!None!!None!!None!!35!!31
+ECON!!300!!B!!Fundam. of Econometr!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!U Hanif!!EBLOCKE041!!None!!None!!None!!None!!35!!30
 ECON!!302!!A!!Res Meth. & Com. Ap!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!S Lodhi!!EBLOCKE241!!None!!None!!None!!None!!35!!7
-ECON!!302!!B!!Res Meth. & Com. Ap!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!M Tahir!!EBLOCKE241!!None!!None!!None!!None!!35!!29
-ECON!!304!!A!!Managerial Economics!!3.00!!['T', 'R']!!12:30!!13:45!!U Hanif!!EBLOCKE202!!None!!None!!None!!None!!35!!31
+ECON!!302!!B!!Res Meth. & Com. Ap!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!M Tahir!!EBLOCKE241!!None!!None!!None!!None!!35!!28
+ECON!!304!!A!!Managerial Economics!!3.00!!['T', 'R']!!12:30!!13:45!!U Hanif!!EBLOCKE202!!None!!None!!None!!None!!35!!30
 ECON!!304!!B!!Managerial Economics!!3.00!!['T', 'R']!!14:00!!15:15!!U Hanif!!EBLOCKE202!!None!!None!!None!!None!!35!!33
 ECON!!309!!A!!Econometric Methods!!3.00!!['T', 'R']!!12:30!!13:45!!Z Iqbal!!EBLOCKE204!!None!!None!!None!!None!!35!!27
 ECON!!312!!A!!Behavioral Economics!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!R Ahmed!!EBLOCKE203!!None!!None!!None!!None!!35!!0
 ECON!!315!!A!!Advanced Math Econ!!3.00!!['T', 'R']!!12:30!!13:45!!A Batool!!EBLOCKE205!!None!!None!!None!!None!!35!!26
-ECON!!320!!A!!Econ.of Invest & Fin!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Lodhi!!EBLOCKE203!!None!!None!!None!!None!!35!!14
+ECON!!320!!A!!Econ.of Invest & Fin!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Lodhi!!EBLOCKE203!!None!!None!!None!!None!!35!!13
 ECON!!322!!A!!Data Analy for Econo!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!S Waqar!!EBLOCKE205!!None!!None!!None!!None!!35!!25
 ECON!!323!!A!!Digital Economics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!A Jalil!!EBLOCKE204!!None!!None!!None!!None!!35!!10
 ECON!!325!!A!!Islamic Economics!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!R Ahmed!!EBLOCKE205!!None!!None!!None!!None!!35!!4
@@ -426,19 +426,19 @@ ECON!!728!!A!!Adv.Monetary Economi!!3.00!!['W']!!16:00!!19:00!!M Tahir!!EBLOCKE2
 ECON!!799A!!A!!Research Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!M Bhatti!!TBDTBD!!None!!None!!None!!None!!25!!25
 ECON!!799B!!A!!Research Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!M Bhatti!!TBDTBD!!None!!None!!None!!None!!25!!25
 EDUC!!110!!D!!Foundations of Educ.!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!A Khan!!EBLOCKE122!!None!!None!!None!!None!!35!!0
-EDUC!!110!!G!!Foundations of Educ.!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!J Hassan!!SBLOCKS424!!None!!None!!None!!None!!35!!1
-EDUC!!110!!I!!Foundations of Educ.!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!M Raza!!SBLOCKS215!!None!!None!!None!!None!!35!!1
-EDUC!!120!!A!!Educ Psychology!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!M Raza!!EBLOCKE214!!None!!None!!None!!None!!35!!1
+EDUC!!110!!G!!Foundations of Educ.!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!J Hassan!!SBLOCKS424!!None!!None!!None!!None!!35!!2
+EDUC!!110!!I!!Foundations of Educ.!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!M Raza!!SBLOCKS215!!None!!None!!None!!None!!35!!0
+EDUC!!120!!A!!Educ Psychology!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!M Raza!!EBLOCKE214!!None!!None!!None!!None!!35!!0
 EDUC!!120!!B!!Educ Psychology!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!R. Farooq!!SBLOCKS213!!None!!None!!None!!None!!35!!16
 EDUC!!120!!C!!Educ Psychology!!3.00!!['T', 'R']!!12:30!!13:45!!A Khan!!SBLOCKS420!!None!!None!!None!!None!!35!!0
 EDUC!!120!!D!!Educ Psychology!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!R. Farooq!!SBLOCKS109!!None!!None!!None!!None!!35!!0
-EDUC!!120!!E!!Educ Psychology!!3.00!!['T', 'R']!!09:30!!10:45!!S Burhan!!SBLOCKS109!!None!!None!!None!!None!!35!!8
+EDUC!!120!!E!!Educ Psychology!!3.00!!['T', 'R']!!09:30!!10:45!!S Burhan!!SBLOCKS109!!None!!None!!None!!None!!35!!7
 EDUC!!120!!F!!Educ Psychology!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Khan!!EBLOCKE140!!None!!None!!None!!None!!35!!0
 EDUC!!120!!G!!Educ Psychology!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!SBLOCKS213!!None!!None!!None!!None!!35!!0
 EDUC!!120!!H!!Educ Psychology!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!SBLOCKS216!!None!!None!!None!!None!!35!!28
-EDUC!!160!!A!!School, Community and Teacher!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Khokhar!!SBLOCKS213!!None!!None!!None!!None!!35!!30
+EDUC!!160!!A!!School, Community and Teacher!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Khokhar!!SBLOCKS213!!None!!None!!None!!None!!35!!29
 EDUC!!240!!A!!Technology in Educat!!3.00!!['T', 'R']!!11:00!!12:15!!A Aslam!!EBLOCKE242!!None!!None!!None!!None!!35!!26
-EDUC!!300!!A!!Inst. Mthds & Strate!!3.00!!['T', 'R']!!12:30!!13:45!!R. Farooq!!SBLOCKS424!!None!!None!!None!!None!!35!!14
+EDUC!!300!!A!!Inst. Mthds & Strate!!3.00!!['T', 'R']!!12:30!!13:45!!R. Farooq!!SBLOCKS424!!None!!None!!None!!None!!35!!13
 EDUC!!320!!A!!Intro Research in Ed!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!M Raza!!EBLOCKE214!!None!!None!!None!!None!!35!!29
 EDUC!!340!!A!!Early Childhood Educ!!3.00!!['T', 'R']!!15:30!!16:45!!A Khan!!EBLOCKE040!!None!!None!!None!!None!!35!!33
 EDUC!!350!!A!!Classroom Management!!3.00!!['T', 'R']!!08:00!!09:15!!J Hassan!!SBLOCKS417!!None!!None!!None!!None!!35!!28
@@ -458,7 +458,7 @@ ENGL!!106!!C!!Functional English!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!F Aftab!!
 ENGL!!108!!A!!Expository Writing!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!N Rehman!!SBLOCKS119!!None!!None!!None!!None!!25!!0
 ENGL!!108!!AA!!Expository Writing!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!F Saeed!!EBLOCKE227!!None!!None!!None!!None!!25!!0
 ENGL!!108!!AB!!Expository Writing!!3.00!!['T', 'R']!!08:00!!09:15!!F Saeed!!SBLOCKS115!!None!!None!!None!!None!!25!!0
-ENGL!!108!!AC!!Expository Writing!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!A Fareed!!SBLOCKS115!!None!!None!!None!!None!!25!!0
+ENGL!!108!!AC!!Expository Writing!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!A Fareed!!SBLOCKS115!!None!!None!!None!!None!!25!!2
 ENGL!!108!!AD!!Expository Writing!!3.00!!['T', 'R']!!15:30!!16:45!!M Zia!!SBLOCKS109!!None!!None!!None!!None!!25!!0
 ENGL!!108!!B!!Expository Writing!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!A Zia!!SBLOCKS416!!None!!None!!None!!None!!25!!0
 ENGL!!108!!BB!!Expository Writing!!3.00!!['T', 'R']!!14:00!!15:15!!S Mir!!SBLOCKS112!!None!!None!!None!!None!!25!!0
@@ -489,17 +489,17 @@ ENGL!!108!!S!!Expository Writing!!3.00!!['T', 'R']!!12:30!!13:45!!S Pervez!!EBLO
 ENGL!!108!!SS!!Expository Writing!!3.00!!['T', 'R']!!08:00!!09:15!!TBD!!EBLOCKE126!!None!!None!!None!!None!!25!!24
 ENGL!!108!!T!!Expository Writing!!3.00!!['T', 'R']!!08:00!!09:15!!S Pervez!!EBLOCKE222!!None!!None!!None!!None!!25!!0
 ENGL!!108!!TT!!Expository Writing!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!SBLOCKS111!!None!!None!!None!!None!!25!!24
-ENGL!!108!!U!!Expository Writing!!3.00!!['T', 'R']!!12:30!!13:45!!TBD!!SBLOCKS119!!None!!None!!None!!None!!25!!5
+ENGL!!108!!U!!Expository Writing!!3.00!!['T', 'R']!!12:30!!13:45!!TBD!!SBLOCKS119!!None!!None!!None!!None!!25!!4
 ENGL!!108!!UU!!Expository Writing!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!SBLOCKS007!!None!!None!!None!!None!!25!!22
 ENGL!!108!!V!!Expository Writing!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!TBD!!EBLOCKE103!!None!!None!!None!!None!!25!!20
 ENGL!!108!!W!!Expository Writing!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Javed!!SBLOCKS413!!None!!None!!None!!None!!25!!0
 ENGL!!108!!Y!!Expository Writing!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!T Bokhari!!SBLOCKS425!!None!!None!!None!!None!!25!!14
 ENGL!!110!!A!!Contemp Short Story!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!N Ahmad!!EBLOCKE221!!None!!None!!None!!None!!35!!12
 ENGL!!175!!A!!Crit. Think.&Reading!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Zia!!EBLOCKE221!!None!!None!!None!!None!!35!!26
-ENGL!!175!!B!!Crit. Think.&Reading!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Hanif!!SBLOCKS116!!None!!None!!None!!None!!35!!1
+ENGL!!175!!B!!Crit. Think.&Reading!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Hanif!!SBLOCKS116!!None!!None!!None!!None!!35!!0
 ENGL!!201!!A!!Intro to English lit!!3.00!!['T', 'R']!!12:30!!13:45!!R Wasif!!EBLOCKE221!!None!!None!!None!!None!!35!!0
 ENGL!!201!!B!!Intro to English lit!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!Quratulaen!!EBLOCKE221!!None!!None!!None!!None!!35!!5
-ENGL!!214!!A!!18th Century Novel!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!I Sayed!!EBLOCKE222!!None!!None!!None!!None!!35!!16
+ENGL!!214!!A!!18th Century Novel!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!I Sayed!!EBLOCKE222!!None!!None!!None!!None!!35!!17
 ENGL!!250!!A!!Creative Writing!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!N Rehman!!EBLOCKE222!!None!!None!!None!!None!!35!!33
 ENGL!!301!!A!!19th Ctry Engl Novel!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!F Zaheer!!EBLOCKE222!!None!!None!!None!!None!!35!!18
 ENGL!!303!!A!!Science Fiction!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!Quratulaen!!EBLOCKE221!!None!!None!!None!!None!!35!!13
@@ -507,7 +507,7 @@ ENGL!!307!!A!!Classical Drama!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!I Sayed!!EBL
 ENGL!!310!!A!!British Romantic Poe!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE221!!None!!None!!None!!None!!35!!32
 ENGL!!315!!A!!Poetry I!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!S Maqbool!!EBLOCKE221!!None!!None!!None!!None!!35!!23
 ENGL!!317!!A!!Existential Phi.&Lit!!3.00!!['T', 'R']!!14:00!!15:15!!M Saleh!!EBLOCKE221!!None!!None!!None!!None!!35!!29
-ENGL!!323!!A!!Amer. Poetry & dram!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!I Sayed!!EBLOCKE222!!None!!None!!None!!None!!35!!27
+ENGL!!323!!A!!Amer. Poetry & dram!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!I Sayed!!EBLOCKE222!!None!!None!!None!!None!!35!!26
 ENGL!!328!!A!!Trauma Lit.&Theory!!3.00!!['T', 'R']!!11:00!!12:15!!F Syeda!!EBLOCKE221!!None!!None!!None!!None!!35!!22
 ENGL!!331!!A!!Research Methods!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!S Mir!!EBLOCKE221!!None!!None!!None!!None!!35!!26
 ENGL!!350!!A!!Adv. Creative Writin!!3.00!!['T', 'R']!!15:30!!16:45!!M Shahid!!EBLOCKE221!!None!!None!!None!!None!!35!!25
@@ -517,15 +517,17 @@ ENGL!!406!!A!!Literature, Gender,!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!T Bokhar
 ENGL!!407!!A!!Pakistani Literature!!3.00!!['T', 'R']!!09:30!!10:45!!F Syeda!!EBLOCKE221!!None!!None!!None!!None!!35!!28
 ENGL!!445!!A!!Literature & Environ!!3.00!!['T', 'R']!!11:00!!12:15!!S Maqbool!!EBLOCKE222!!None!!None!!None!!None!!35!!30
 ENGL!!499!!A!!Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!F Zaheer!!TBDTBD!!None!!None!!None!!None!!35!!24
-ENGL!!513!!A!!Language and Gender!!3.00!!['W']!!16:00!!19:00!!S Mir!!EBLOCKE202!!None!!None!!None!!None!!25!!23
-ENGL!!516!!A!!Minority Literatures!!3.00!!['W']!!16:00!!19:00!!F Syeda!!EBLOCKE206!!None!!None!!None!!None!!25!!15
-ENGL!!520!!A!!Critical Theory!!3.00!!['M']!!16:00!!19:00!!F Zaheer!!EBLOCKE206!!None!!None!!None!!None!!35!!23
-ENGL!!550!!A!!Muslim Women's Voice!!3.00!!['R']!!16:00!!19:00!!N Langah!!EBLOCKE202!!None!!None!!None!!None!!35!!35
-ENGL!!611!!A!!Dystopian Fiction!!3.00!!['R']!!16:00!!19:00!!Quratulaen!!EBLOCKE206!!None!!None!!None!!None!!35!!25
-ENGL!!618!!A!!Aesthetics & Poetry!!3.00!!['T']!!16:00!!19:00!!S Maqbool!!EBLOCKE206!!None!!None!!None!!None!!25!!25
-ENGL!!620!!A!!Trauma Lit.&Theory!!3.00!!['T']!!16:00!!19:00!!M Saleh!!EBLOCKE202!!None!!None!!None!!None!!25!!16
+ENGL!!513!!A!!Language and Gender!!3.00!!['W']!!16:00!!19:00!!S Mir!!EBLOCKE202!!None!!None!!None!!None!!30!!28
+ENGL!!516!!A!!Minority Literatures!!3.00!!['W']!!16:00!!19:00!!F Syeda!!EBLOCKE206!!None!!None!!None!!None!!30!!20
+ENGL!!520!!A!!Critical Theory!!3.00!!['M']!!16:00!!19:00!!F Zaheer!!EBLOCKE206!!None!!None!!None!!None!!30!!18
+ENGL!!550!!A!!Muslim Women's Voice!!3.00!!['R']!!16:00!!19:00!!N Langah!!EBLOCKE202!!None!!None!!None!!None!!30!!30
+ENGL!!611!!A!!Dystopian Fiction!!3.00!!['R']!!16:00!!19:00!!Quratulaen!!EBLOCKE206!!None!!None!!None!!None!!30!!20
+ENGL!!618!!A!!Aesthetics & Poetry!!3.00!!['T']!!16:00!!19:00!!S Maqbool!!EBLOCKE206!!None!!None!!None!!None!!30!!30
+ENGL!!620!!A!!Trauma Lit.&Theory!!3.00!!['T']!!16:00!!19:00!!M Saleh!!EBLOCKE202!!None!!None!!None!!None!!30!!21
 ENGL!!699A!!E!!Thesis and Viva!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!Quratulaen!!TBDTBD!!None!!None!!None!!None!!30!!20
-ENGL!!802!!A!!Violence andTrauma in Contemporary!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!N Langah!!TBDTBD!!None!!None!!None!!None!!25!!25
+ENGL!!801!!A!!Application of Modern and Contempor!!3.00!!['M']!!10:00!!13:00!!S Mir!!EBLOCKE206!!None!!None!!None!!None!!30!!30
+ENGL!!802!!A!!Violence andTrauma in Contemporary!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!N Langah!!TBDTBD!!None!!None!!None!!None!!30!!30
+ENGL!!805!!A!!Literature & Human Rights!!3.00!!['W']!!10:00!!13:00!!F Syeda!!EBLOCKE206!!None!!None!!None!!None!!30!!30
 ENVR!!101!!A!!Intro Env Sciences!!3.00!!['M', 'W']!!10:00!!10:50!!TBD!!SBLOCKS424!!SBLOCKS039!!['M']!!14:00!!15:50!!35!!0
 ENVR!!101!!B!!Intro Env Sciences!!3.00!!['M', 'W']!!14:00!!14:50!!D Bakker!!SBLOCKS424!!SBLOCKS039!!['R']!!14:00!!15:50!!35!!0
 ENVR!!101!!C!!Intro Env Sciences!!3.00!!['T', 'R']!!14:00!!14:50!!TBD!!SBLOCKS424!!SBLOCKS039!!['F']!!14:00!!15:50!!35!!0
@@ -534,13 +536,13 @@ ENVR!!160!!A!!Intro. Org Biochem!!4.00!!['M', 'W', 'F']!!10:00!!10:50!!S Jelani!
 ENVR!!160!!B!!Intro. Org Biochem!!4.00!!['T', 'R']!!09:30!!10:45!!D Ahmed!!SBLOCKS212!!SBLOCKS135!!['T']!!11:00!!12:50!!10!!0
 ENVR!!210!!A!!Earth's Physl Realms!!3.00!!['T', 'R']!!09:30!!10:45!!K Shafiqu!!EBLOCKE242!!None!!None!!None!!None!!25!!8
 ENVR!!212!!A!!Res Methds&Stats!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Hanook!!EBLOCKE105!!None!!None!!None!!None!!15!!5
-ENVR!!250!!A!!Intro. to Sustainability and CC!!3.00!!['T', 'R']!!09:30!!10:45!!S Machado!!SBLOCKS417!!None!!None!!None!!None!!35!!15
+ENVR!!250!!A!!Intro. to Sustainability and CC!!3.00!!['T', 'R']!!09:30!!10:45!!S Machado!!SBLOCKS417!!None!!None!!None!!None!!35!!14
 ENVR!!252!!A!!Environ. Pollution!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!M Shahbaz!!SBLOCKS424!!None!!None!!None!!None!!35!!28
 ENVR!!252!!B!!Environ. Pollution!!3.00!!['T', 'R']!!11:00!!12:15!!S Ilyas!!SBLOCKS424!!None!!None!!None!!None!!35!!13
 ENVR!!253!!A!!Energy & Environmental Stewardship!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!TBD!!SBLOCKS416!!None!!None!!None!!None!!35!!34
 ENVR!!260!!A!!Public Health and Environment!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!SBLOCKS424!!None!!None!!None!!None!!35!!28
 ENVR!!270!!A!!Environmental Monitoring!!3.00!!['T', 'R']!!15:30!!16:45!!TBD!!SBLOCKS417!!None!!None!!None!!None!!35!!33
-ENVR!!311!!A!!Fund Analy. Chem!!4.00!!['T', 'R']!!11:00!!12:15!!S Azeem!!SBLOCKS213!!SBLOCKS138!!['W']!!11:00!!12:50!!10!!0
+ENVR!!311!!A!!Fund Analy. Chem!!4.00!!['T', 'R']!!11:00!!12:15!!S Azeem!!SBLOCKS112!!SBLOCKS138!!['W']!!11:00!!12:50!!10!!0
 ENVR!!323!!A!!Applied Ecology!!3.00!!['M', 'F']!!12:00!!12:50!!S Akram!!SBLOCKS417!!SBLOCKS039!!['T']!!14:00!!15:50!!35!!13
 ENVR!!402!!A!!Solid Waste Manag.!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Akram!!SBLOCKS424!!None!!None!!None!!None!!35!!24
 ENVR!!403!!A!!Occu Health & Safety!!3.00!!['T', 'R']!!11:00!!12:15!!S Machado!!SBLOCKS417!!None!!None!!None!!None!!35!!29
@@ -549,7 +551,7 @@ ENVR!!405!!A!!Conservation Biol!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!SBLOC
 ENVR!!413!!A!!Envr. Toxicology!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!M Shahbaz!!SBLOCKS417!!None!!None!!None!!None!!35!!17
 ENVR!!415!!A!!Envr. Management Sys!!3.00!!['T', 'R']!!15:30!!16:45!!TBD!!SBLOCKS416!!None!!None!!None!!None!!35!!28
 ENVR!!416!!A!!Wastewater treatment!!3.00!!['T', 'R']!!14:00!!14:50!!S Ilyas!!SBLOCKS417!!SBLOCKS039!!['F']!!09:00!!10:50!!35!!33
-ENVR!!499A!!A!!Project/Research!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ilyas!!TBDTBD!!None!!None!!None!!None!!35!!34
+ENVR!!499A!!A!!Project/Research!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ilyas!!TBDTBD!!None!!None!!None!!None!!35!!33
 ENVR!!499B!!A!!Project/Research!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ilyas!!TBDTBD!!None!!None!!None!!None!!35!!35
 ENVR!!511!!A!!Envr.Appl.Nano.Mater!!3.00!!['T', 'R']!!17:30!!18:45!!M Shahbaz!!SBLOCKS424!!None!!None!!None!!None!!30!!30
 ENVR!!602!!A!!Pol Control Techn!!3.00!!['T', 'R']!!16:00!!17:15!!S Ilyas!!SBLOCKS424!!None!!None!!None!!None!!30!!25
@@ -558,7 +560,7 @@ ENVR!!605!!A!!Research Methods!!3.00!!['M', 'W']!!16:00!!17:15!!S Machado!!SBLOC
 ENVR!!611!!A!!Carb.Sequestrat&Envr!!3.00!!['M', 'W']!!17:15!!18:45!!D Bakker!!SBLOCKS424!!None!!None!!None!!None!!30!!25
 ENVR!!699A!!A!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ilyas!!TBDTBD!!None!!None!!None!!None!!10!!10
 ENVR!!699B!!A!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!D Bakker!!TBDTBD!!None!!None!!None!!None!!10!!9
-ENVR!!699B!!B!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Aslam!!TBDTBD!!None!!None!!None!!None!!10!!9
+ENVR!!699B!!B!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Aslam!!TBDTBD!!None!!None!!None!!None!!10!!8
 ENVR!!699B!!C!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ilyas!!TBDTBD!!None!!None!!None!!None!!10!!8
 ENVR!!699B!!D!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Machado!!TBDTBD!!None!!None!!None!!None!!10!!8
 ENVR!!699B!!E!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Akram!!TBDTBD!!None!!None!!None!!None!!10!!9
@@ -580,7 +582,7 @@ FSQM!!699A!!B!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Ul Haq!!
 FSQM!!699A!!C!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Khokhar!!TBDTBD!!None!!None!!None!!None!!20!!20
 FSQM!!699A!!D!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!K Muaz!!TBDTBD!!None!!None!!None!!None!!20!!20
 FSQM!!699A!!E!!Research!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!M Imran!!TBDTBD!!None!!None!!None!!None!!20!!20
-FSQM!!699B!!A!!Research Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!TBD!!TBDTBD!!None!!None!!None!!None!!25!!25
+FSQM!!699B!!A!!Research Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!TBD!!TBDTBD!!None!!None!!None!!None!!25!!23
 FSQM!!699B!!B!!Research Thesis!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Ul Haq!!TBDTBD!!None!!None!!None!!None!!35!!35
 FSQM!!699B!!BB!!Research Thesis!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Ul Haq!!TBDTBD!!None!!None!!None!!None!!35!!35
 FSQM!!699B!!C!!Research Thesis!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Khokhar!!TBDTBD!!None!!None!!None!!None!!35!!35
@@ -598,7 +600,7 @@ FSQM!!699E!!C!!Reserach Thesis!!0!!['M', 'T', 'W', 'R', 'F']!!None!!None!!I Khok
 FSQM!!699E!!D!!Reserach Thesis!!0!!['M', 'T', 'W', 'R', 'F']!!None!!None!!K Muaz!!TBDTBD!!None!!None!!None!!None!!25!!25
 FSQM!!699E!!E!!Reserach Thesis!!0!!['M', 'T', 'W', 'R', 'F']!!None!!None!!M Imran!!TBDTBD!!None!!None!!None!!None!!25!!25
 FSQM!!699E!!F!!Reserach Thesis!!0!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Ali!!TBDTBD!!None!!None!!None!!None!!25!!25
-GEOG!!101!!A!!Funda of Geography!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!K Shafiqu!!EBLOCKE228!!None!!None!!None!!None!!35!!14
+GEOG!!101!!A!!Funda of Geography!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!K Shafiqu!!EBLOCKE228!!None!!None!!None!!None!!35!!13
 GEOG!!101!!E!!Funda of Geography!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE230!!None!!None!!None!!None!!35!!0
 GEOG!!133!!A!!Geog Prof. of Pak.!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE229!!None!!None!!None!!None!!35!!26
 GEOG!!133!!B!!Geog Prof. of Pak.!!3.00!!['T', 'R']!!11:00!!12:15!!A Iqbal!!EBLOCKE228!!None!!None!!None!!None!!35!!0
@@ -618,7 +620,7 @@ HIST!!102!!B!!Survey of Westrn Civ!!3.00!!['T', 'R']!!09:30!!10:45!!M Haider!!EB
 HIST!!104!!A!!Introduction to History!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Ijaz!!EBLOCKE121!!None!!None!!None!!None!!35!!0
 HIST!!105!!A!!Survey of Cultural Heritage of Paka!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!U Ibad!!EBLOCKE121!!None!!None!!None!!None!!35!!0
 HIST!!201!!A!!Research Methods!!3.00!!['T', 'R']!!11:00!!12:15!!S Hayat!!EBLOCKE039!!None!!None!!None!!None!!35!!0
-HIST!!202!!B!!Surv of Modern Europ!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!S Sumbal!!EBLOCKE121!!None!!None!!None!!None!!35!!10
+HIST!!202!!B!!Surv of Modern Europ!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!S Sumbal!!EBLOCKE121!!None!!None!!None!!None!!35!!11
 HIST!!204!!B!!History of the U.S!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!M Haider!!EBLOCKE213!!None!!None!!None!!None!!35!!0
 HIST!!207!!A!!British History!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!U Ibad!!EBLOCKE140!!None!!None!!None!!None!!35!!0
 HIST!!209!!A!!History of Early Muslims!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!M Shafqat!!SBLOCKS413!!None!!None!!None!!None!!35!!20
@@ -636,10 +638,10 @@ HPED!!105!!A!!Volleyball(Boys)!!1.00!!['T', 'R']!!16:00!!16:50!!TBD!!VCOURTVCOUR
 HPED!!106!!A!!Physcl. Exercise (Boys)!!1.00!!['T', 'R']!!15:00!!16:00!!TBD!!GYMGYM!!None!!None!!None!!None!!25!!0
 HPED!!107!!A!!Athletics(Boys)!!1.00!!['M', 'W']!!16:00!!17:00!!TBD!!TBDTBD!!None!!None!!None!!None!!25!!0
 HPED!!107!!B!!Athletics(Boys)!!1.00!!['M', 'W']!!16:00!!16:50!!TBD!!ATRACKATRACK!!None!!None!!None!!None!!20!!0
-HPED!!107!!C!!Athletics(Girls)!!1.00!!['M', 'W']!!16:00!!16:50!!S Khaliq!!ATRACKATRACK!!None!!None!!None!!None!!35!!10
-HPED!!111!!A!!Tennis (Girls)!!1.00!!['T', 'R']!!15:00!!16:00!!S Khaliq!!TTENISTBD!!None!!None!!None!!None!!20!!1
-HPED!!112!!A!!Handball (Girls)!!1.00!!['T', 'R']!!16:00!!17:00!!S Khaliq!!HCOURTHCOURT!!None!!None!!None!!None!!35!!24
-HPED!!150!!A!!Advanced first Aid!!4.00!!['M', 'W', 'F']!!08:00!!08:50!!Z Nisa!!EBLOCKE102!!EBLOCKE137!!['M']!!15:00!!16:50!!35!!18
+HPED!!107!!C!!Athletics(Girls)!!1.00!!['M', 'W']!!16:00!!16:50!!S Khaliq!!ATRACKATRACK!!None!!None!!None!!None!!35!!11
+HPED!!111!!A!!Tennis (Girls)!!1.00!!['T', 'R']!!15:00!!16:00!!S Khaliq!!TTENISTBD!!None!!None!!None!!None!!20!!0
+HPED!!112!!A!!Handball (Girls)!!1.00!!['T', 'R']!!16:00!!17:00!!S Khaliq!!HCOURTHCOURT!!None!!None!!None!!None!!35!!23
+HPED!!150!!A!!Advanced first Aid!!4.00!!['M', 'W', 'F']!!08:00!!08:50!!Z Nisa!!EBLOCKE102!!EBLOCKE137!!['M']!!15:00!!16:50!!35!!17
 HPED!!150!!B!!Advanced first Aid!!4.00!!['M', 'W', 'F']!!09:00!!09:50!!Z Nisa!!EBLOCKE102!!EBLOCKE137!!['W']!!15:00!!16:50!!35!!5
 HPED!!151!!A!!Sports Injuries!!2.00!!['T', 'R']!!08:00!!08:50!!Z Nisa!!EBLOCKE102!!None!!None!!None!!None!!35!!0
 HPED!!151!!B!!Sports Injuries!!2.00!!['T', 'R']!!09:30!!10:20!!Z Nisa!!EBLOCKE102!!None!!None!!None!!None!!35!!0
@@ -654,7 +656,7 @@ ISLM!!100B!!H!!Fehm-e-Quran II!!1.00!!['T']!!15:00!!15:50!!N Ahmad!!EBLOCKE038!!
 ISLM!!100B!!I!!Fehm-e-Quran II!!1.00!!['T']!!15:00!!15:50!!N Ahmad!!EBLOCKE038!!None!!None!!None!!None!!35!!26
 ISLM!!100B!!J!!Fehm-e-Quran II!!1.00!!['M']!!14:00!!14:50!!Z Azam!!EBLOCKE038!!None!!None!!None!!None!!35!!0
 ISLM!!100B!!K!!Fehm-e-Quran II!!1.00!!['M']!!14:00!!14:50!!Z Azam!!EBLOCKE038!!None!!None!!None!!None!!35!!0
-ISLM!!100B!!L!!Fehm-e-Quran II!!1.00!!['M']!!14:00!!14:50!!Z Azam!!EBLOCKE038!!None!!None!!None!!None!!35!!0
+ISLM!!100B!!L!!Fehm-e-Quran II!!1.00!!['M']!!14:00!!14:50!!Z Azam!!EBLOCKE038!!None!!None!!None!!None!!35!!1
 ISLM!!100B!!M!!Fehm-e-Quran II!!1.00!!['R']!!15:00!!15:50!!TBD!!EBLOCKE038!!None!!None!!None!!None!!35!!34
 ISLM!!100B!!N!!Fehm-e-Quran II!!1.00!!['R']!!15:00!!15:50!!TBD!!EBLOCKE038!!None!!None!!None!!None!!35!!35
 ISLM!!100B!!O!!Fehm-e-Quran II!!1.00!!['R']!!15:00!!15:50!!TBD!!EBLOCKE038!!None!!None!!None!!None!!35!!35
@@ -677,7 +679,7 @@ ISLM!!104!!A!!Arab. Comm. Skills!!3.00!!['T', 'R']!!09:30!!10:45!!A Rehman!!EBLO
 ISLM!!302!!A!!Islam Jurispurden-I!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!H Ahmad!!EBLOCKE137!!None!!None!!None!!None!!35!!29
 ISLM!!304!!A!!Seerat-Un-Nabi!!3.00!!['T', 'R']!!11:00!!12:15!!A Rehman!!EBLOCKE230!!None!!None!!None!!None!!35!!17
 ISLM!!305!!A!!Interfaith Dialogue!!3.00!!['T', 'R']!!09:30!!10:45!!Z Azam!!EBLOCKE229!!None!!None!!None!!None!!20!!0
-ISLM!!307!!A!!Sufism in Islam!!3.00!!['T', 'R']!!12:30!!13:45!!N Ahmad!!EBLOCKE230!!None!!None!!None!!None!!35!!20
+ISLM!!307!!A!!Sufism in Islam!!3.00!!['T', 'R']!!12:30!!13:45!!N Ahmad!!EBLOCKE230!!None!!None!!None!!None!!35!!19
 ISLM!!308!!A!!Islamic Theology!!3.00!!['T', 'R']!!11:00!!12:15!!A Naeem!!EBLOCKE229!!None!!None!!None!!None!!35!!33
 ISLM!!401!!A!!Comp. Stud. of Relig!!3.00!!['T', 'R']!!12:30!!13:45!!H Ghani!!EBLOCKE229!!None!!None!!None!!None!!35!!26
 KORN!!101!!A!!Korean I!!3.00!!['T', 'R']!!12:30!!13:45!!S K Sook!!EBLOCKE214!!None!!None!!None!!None!!20!!0
@@ -686,7 +688,7 @@ KORN!!101!!C!!Korean I!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!TBD!!EBLOCKE139!!No
 KORN!!102!!A!!Korean II!!3.00!!['T', 'R']!!12:30!!13:45!!J Park!!EBLOCKE139!!None!!None!!None!!None!!20!!12
 LING!!207!!A!!History of Eng. Lang!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!R John!!EBLOCKE227!!None!!None!!None!!None!!35!!31
 LING!!217!!A!!Introduction to Ling!!3.00!!['T', 'R']!!11:00!!12:15!!F Aftab!!EBLOCKE227!!None!!None!!None!!None!!35!!11
-LING!!217!!B!!Introduction to Ling!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!N Justin!!EBLOCKE227!!None!!None!!None!!None!!35!!26
+LING!!217!!B!!Introduction to Ling!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!N Justin!!EBLOCKE227!!None!!None!!None!!None!!35!!25
 LING!!304!!A!!Semantics!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!N Justin!!EBLOCKE227!!None!!None!!None!!None!!35!!29
 LING!!306!!A!!Digital Humanities!!3.00!!['T', 'R']!!15:30!!16:45!!A Khalid!!EBLOCKE227!!None!!None!!None!!None!!35!!32
 LING!!308!!A!!Translation Studies!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!A Wasim!!EBLOCKE227!!None!!None!!None!!None!!35!!35
@@ -697,10 +699,10 @@ LING!!413!!A!!Sociolinguistics!!3.00!!['T', 'R']!!08:00!!09:15!!A Alphonce!!EBLO
 LING!!495!!A!!Res.Methods in Ling!!3.00!!['T', 'R']!!12:30!!13:45!!A Alphonce!!EBLOCKE227!!None!!None!!None!!None!!35!!33
 LING!!499!!A!!Thesis!!6.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!F Syeda!!TBDTBD!!None!!None!!None!!None!!25!!21
 MATH!!095!!A!!Math Remedial!!0!!['T', 'R']!!15:30!!16:45!!R Malik!!SBLOCKS410!!None!!None!!None!!None!!35!!0
-MATH!!095!!B!!Math Remedial!!0!!['M', 'W', 'F']!!15:00!!15:50!!R Malik!!SBLOCKS424!!None!!None!!None!!None!!35!!13
+MATH!!095!!B!!Math Remedial!!0!!['M', 'W', 'F']!!15:00!!15:50!!R Malik!!SBLOCKS424!!None!!None!!None!!None!!35!!12
 MATH!!101!!A!!Pre-Calc & Trigonom.!!3.00!!['T', 'R']!!14:00!!15:15!!F Ibraheem!!SBLOCKS410!!None!!None!!None!!None!!35!!18
 MATH!!101!!B!!Pre-Calc & Trigonom.!!3.00!!['T', 'R']!!09:30!!10:45!!F Janjua!!SBLOCKS410!!None!!None!!None!!None!!35!!16
-MATH!!102!!A!!Calculus 1!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Malik!!SBLOCKS410!!None!!None!!None!!None!!20!!0
+MATH!!102!!A!!Calculus 1!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Malik!!SBLOCKS410!!None!!None!!None!!None!!20!!1
 MATH!!102!!B!!Calculus 1!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!N Shahid!!SBLOCKS412!!None!!None!!None!!None!!30!!4
 MATH!!102!!C!!Calculus 1!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!F Ibraheem!!SBLOCKS312!!None!!None!!None!!None!!30!!14
 MATH!!103!!A!!Intro. Lin. Algebra!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Nadeem!!SBLOCKS412!!None!!None!!None!!None!!20!!6
@@ -754,7 +756,7 @@ MCOM!!301!!B!!Media Systems!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!TBD!!EBLOCKE03
 MCOM!!310!!A!!MCOM Studies!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Malik!!EBLOCKE040!!None!!None!!None!!None!!35!!0
 MCOM!!310!!B!!MCOM Studies!!3.00!!['T', 'R']!!08:00!!09:15!!A Amir!!EBLOCKE103!!None!!None!!None!!None!!35!!20
 MCOM!!400!!A!!Med Mngt. in Ad & PR!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!M Batool!!EBLOCKE040!!None!!None!!None!!None!!35!!29
-MCOM!!400!!B!!Med Mngt. in Ad & PR!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!M Batool!!EBLOCKE040!!None!!None!!None!!None!!35!!5
+MCOM!!400!!B!!Med Mngt. in Ad & PR!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!M Batool!!EBLOCKE040!!None!!None!!None!!None!!35!!4
 MCOM!!401!!A!!Radio Broadcasting:!!3.00!!['T', 'R']!!08:00!!09:15!!S. Zehra!!EBLOCKE041!!None!!None!!None!!None!!35!!2
 MCOM!!403!!A!!Intl. Journalism!!3.00!!['T', 'R']!!12:30!!13:45!!A Khan!!EBLOCKE040!!None!!None!!None!!None!!35!!0
 MCOM!!409!!A!!Theories of Mass Com!!3.00!!['T', 'R']!!11:00!!12:15!!Dr S Abbas!!EBLOCKE040!!None!!None!!None!!None!!35!!20
@@ -763,7 +765,7 @@ MCOM!!414!!A!!Research Methodology!!3.00!!['T', 'R']!!09:30!!10:45!!F Jabeen!!EB
 MCOM!!414!!B!!Research Methodology!!3.00!!['T', 'R']!!11:00!!12:15!!F Jabeen!!EBLOCKE041!!None!!None!!None!!None!!35!!27
 MCOM!!415!!A!!Comm Campaign Design!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!S Saleem!!EBLOCKE041!!None!!None!!None!!None!!35!!0
 MCOM!!415!!B!!Comm Campaign Design!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!S Saleem!!EBLOCKE041!!None!!None!!None!!None!!35!!35
-MCOM!!430!!A!!Media Lab!!4.00!!['T', 'R']!!11:00!!12:15!!S Saleem!!MCENTE01!!None!!None!!None!!None!!35!!25
+MCOM!!430!!A!!Media Lab!!4.00!!['T', 'R']!!11:00!!12:15!!S Saleem!!MCENTE01!!None!!None!!None!!None!!35!!26
 MCOM!!499!!A!!Research Thesis/Proj!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!TBD!!TBDTBD!!None!!None!!None!!None!!35!!2
 MCOM!!512!!A!!Comm.Res.MethodsII!!3.00!!['R']!!16:00!!19:00!!Dr S Abbas!!EBLOCKE204!!None!!None!!None!!None!!35!!32
 MCOM!!517!!A!!M.Debate:Issu.MCOM!!3.00!!['M']!!16:00!!19:00!!A Muzamil!!SBLOCKS410!!None!!None!!None!!None!!35!!32
@@ -783,7 +785,7 @@ PHIL!!221!!B!!Logic How to Think!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!T Farouk!
 PHIL!!331!!A!!Thoeries of Ethics!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!G Irfan!!EBLOCKE229!!None!!None!!None!!None!!35!!24
 PHIL!!341!!A!!Epistemology!!3.00!!['T', 'R']!!12:30!!13:45!!T Farouk!!EBLOCKE228!!None!!None!!None!!None!!35!!24
 PHIL!!499!!A!!phil.research&semiar!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!T Farouk!!TBDTBD!!None!!None!!None!!None!!35!!34
-PHYS!!100!!A!!Intro. to Physics!!3.00!!['T', 'R']!!14:00!!14:50!!S Shabbir!!SBLOCKS007!!SBLOCKS029!!['W']!!14:00!!15:50!!35!!1
+PHYS!!100!!A!!Intro. to Physics!!3.00!!['T', 'R']!!14:00!!14:50!!S Shabbir!!SBLOCKS007!!SBLOCKS029!!['W']!!14:00!!15:50!!35!!0
 PHYS!!100!!B!!Intro. to Physics!!3.00!!['T', 'R']!!11:00!!11:50!!S Shabbir!!SBLOCKS039!!SBLOCKS027A!!['F']!!14:00!!16:00!!35!!0
 PHYS!!101!!A!!General Physics I!!3.00!!['T', 'R']!!11:00!!11:50!!S Shah!!SBLOCKS029!!SBLOCKS029!!['R']!!09:00!!10:50!!35!!0
 PHYS!!101!!B!!General Physics I!!3.00!!['M', 'W']!!12:00!!12:50!!A Rehman!!SBLOCKS039!!SBLOCKS029!!['R']!!14:00!!15:50!!35!!0
@@ -813,7 +815,7 @@ PHYS!!717!!A!!Adv.Fluid Dynamics!!3.00!!['M', 'W']!!14:00!!15:15!!L Kahlon!!SBLO
 PKST!!101!!B!!Pakistan Studies!!2.00!!['M', 'W']!!11:00!!11:50!!U Ibad!!EBLOCKE214!!None!!None!!None!!None!!35!!0
 PKST!!101!!E!!Pakistan Studies!!2.00!!['M']!!11:00!!11:50!!M Shafqat!!EBLOCKE137!!EBLOCKE214!!['F']!!11:00!!11:50!!35!!0
 PLSC!!101!!D!!Intro to Pol Science!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!K Khan!!EBLOCKE122!!None!!None!!None!!None!!35!!0
-PLSC!!101!!E!!Intro to Pol Science!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!A Qureshi!!EBLOCKE122!!None!!None!!None!!None!!35!!4
+PLSC!!101!!E!!Intro to Pol Science!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!A Qureshi!!EBLOCKE122!!None!!None!!None!!None!!35!!3
 PLSC!!101!!F!!Intro to Pol Science!!3.00!!['T', 'R']!!08:00!!09:15!!M A Imran!!EBLOCKE122!!None!!None!!None!!None!!35!!0
 PLSC!!101!!H!!Intro to Pol Science!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!S Awan!!EBLOCKE105!!None!!None!!None!!None!!35!!0
 PLSC!!101!!I!!Intro to Pol Science!!3.00!!['T', 'R']!!15:30!!16:45!!M U Farooq!!EBLOCKE126!!None!!None!!None!!None!!35!!0
@@ -821,27 +823,27 @@ PLSC!!101!!J!!Intro to Pol Science!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EB
 PLSC!!102!!A!!Pakistan Government!!3.00!!['M', 'W', 'F']!!08:00!!08:50!!M Mirza!!EBLOCKE126!!None!!None!!None!!None!!35!!30
 PLSC!!102!!B!!Pakistan Government!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!K Khan!!EBLOCKE126!!None!!None!!None!!None!!35!!0
 PLSC!!102!!C!!Pakistan Government!!3.00!!['T', 'R']!!09:30!!10:45!!M A Imran!!EBLOCKE122!!None!!None!!None!!None!!35!!0
-PLSC!!202!!A!!Gov. of Dev. Countri!!3.00!!['T', 'R']!!11:00!!12:15!!S Awan!!EBLOCKE122!!None!!None!!None!!None!!35!!15
+PLSC!!202!!A!!Gov. of Dev. Countri!!3.00!!['T', 'R']!!11:00!!12:15!!S Awan!!EBLOCKE122!!None!!None!!None!!None!!35!!13
 PLSC!!203!!A!!International Relati!!3.00!!['T', 'R']!!14:00!!15:15!!M Farooqi!!EBLOCKE122!!None!!None!!None!!None!!35!!0
 PLSC!!203!!B!!International Relati!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!M Mirza!!EBLOCKE126!!None!!None!!None!!None!!35!!22
 PLSC!!212!!A!!Theor Comp. Politic!!3.00!!['T', 'R']!!12:30!!13:45!!M U Farooq!!EBLOCKE126!!None!!None!!None!!None!!35!!0
-PLSC!!301!!A!!Ancnt, Mdvl, Poli Th!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!K Khan!!EBLOCKE126!!None!!None!!None!!None!!35!!16
+PLSC!!301!!A!!Ancnt, Mdvl, Poli Th!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!K Khan!!EBLOCKE126!!None!!None!!None!!None!!35!!15
 PLSC!!301!!B!!Ancnt, Mdvl, Poli Th!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!S Awan!!EBLOCKE205!!None!!None!!None!!None!!35!!28
-PLSC!!302!!A!!Modern Political The!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!Q Memon!!EBLOCKE243!!None!!None!!None!!None!!35!!1
+PLSC!!302!!A!!Modern Political The!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!Q Memon!!EBLOCKE243!!None!!None!!None!!None!!35!!0
 PLSC!!303!!A!!Contemp Poli Theory!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!Q Memon!!EBLOCKE213!!None!!None!!None!!None!!35!!10
 PLSC!!304!!A!!Research Methodology!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!A Qureshi!!EBLOCKE126!!None!!None!!None!!None!!35!!14
 PLSC!!310!!A!!Politics Middle East!!3.00!!['T', 'R']!!12:30!!13:45!!M A Imran!!EBLOCKE122!!None!!None!!None!!None!!35!!20
 PLSC!!321!!A!!Pakistan Foreign Pol!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!TBD!!EBLOCKE140!!None!!None!!None!!None!!35!!28
 PLSC!!323!!A!!Intrntl Organization!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!M Farooqi!!EBLOCKE126!!None!!None!!None!!None!!35!!0
-PLSC!!331!!A!!Const Law I - U.S.!!3.00!!['T', 'R']!!11:00!!12:15!!M Younis!!EBLOCKE126!!None!!None!!None!!None!!35!!9
+PLSC!!331!!A!!Const Law I - U.S.!!3.00!!['T', 'R']!!11:00!!12:15!!M Younis!!EBLOCKE126!!None!!None!!None!!None!!35!!8
 PLSC!!336!!A!!Public Administratio!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!K Khan!!EBLOCKE243!!None!!None!!None!!None!!35!!19
 PLSC!!339!!A!!Gender and Politics!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!A. Indrias!!EBLOCKE126!!None!!None!!None!!None!!35!!9
 PLSC!!341!!A!!Politics of China!!3.00!!['T', 'R']!!14:00!!15:15!!M U Farooq!!EBLOCKE126!!None!!None!!None!!None!!35!!25
-PLSC!!400!!A!!Current Political Pr!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!Q Memon!!EBLOCKE230!!None!!None!!None!!None!!35!!13
+PLSC!!400!!A!!Current Political Pr!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!Q Memon!!EBLOCKE230!!None!!None!!None!!None!!35!!12
 PLSC!!401!!A!!International Politi!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!S Sindhu!!EBLOCKE126!!None!!None!!None!!None!!35!!32
 PLSC!!403!!A!!Sem Majr Poli Scienc!!3.00!!['T', 'R']!!09:30!!10:45!!M Younis!!EBLOCKE126!!None!!None!!None!!None!!15!!13
 PLSC!!403!!B!!Sem Majr Poli Scienc!!3.00!!['T', 'R']!!14:00!!15:15!!Q Memon!!EBLOCKE103!!None!!None!!None!!None!!15!!6
-PLSC!!405!!A!!Challenges of Pak!!3.00!!['T', 'R']!!15:30!!16:45!!M Younis!!EBLOCKE122!!None!!None!!None!!None!!35!!15
+PLSC!!405!!A!!Challenges of Pak!!3.00!!['T', 'R']!!15:30!!16:45!!M Younis!!EBLOCKE122!!None!!None!!None!!None!!35!!14
 PLSC!!499!!A!!Capstone Project!!3.00!!['T', 'R']!!14:00!!15:15!!S Sindhu!!EBLOCKE227!!None!!None!!None!!None!!15!!15
 PLSC!!499!!B!!Capstone Project!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!Q Memon!!TBDTBD!!None!!None!!None!!None!!15!!11
 PLSC!!502!!A!!Comparative Politics!!3.00!!['T']!!16:00!!19:00!!S Sindhu!!EBLOCKE205!!None!!None!!None!!None!!25!!19
@@ -879,7 +881,7 @@ PSYC!!301!!A!!Industrial Org Psyc!!3.00!!['T', 'R']!!14:00!!15:15!!E Shahid!!EBL
 PSYC!!301!!B!!Industrial Org Psyc!!3.00!!['T', 'R']!!11:00!!12:15!!U Ilyas!!EBLOCKE246!!None!!None!!None!!None!!35!!5
 PSYC!!305!!A!!Res Meth in Psyc!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Anthoney!!EBLOCKE140!!None!!None!!None!!None!!35!!0
 PSYC!!305!!B!!Res Meth in Psyc!!3.00!!['T', 'R']!!15:30!!16:45!!R Zahir!!EBLOCKE041!!None!!None!!None!!None!!35!!0
-PSYC!!310!!A!!School Psychology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!U Ilyas!!EBLOCKE121!!None!!None!!None!!None!!35!!3
+PSYC!!310!!A!!School Psychology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!U Ilyas!!EBLOCKE121!!None!!None!!None!!None!!35!!2
 PSYC!!310!!B!!School Psychology!!3.00!!['M', 'W', 'F']!!10:00!!10:50!!U Ashiq!!EBLOCKE244!!None!!None!!None!!None!!35!!0
 PSYC!!320!!A!!Cross-Cultural Psych!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!U Ashiq!!EBLOCKE244!!None!!None!!None!!None!!35!!31
 PSYC!!330!!A!!Environmental Psych.!!3.00!!['T', 'R']!!12:30!!13:45!!A Ateeq!!EBLOCKE347!!None!!None!!None!!None!!35!!32
@@ -898,7 +900,7 @@ PSYC!!380!!A!!Liberation Psycholog!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!S Antho
 PSYC!!385!!A!!Forensic Psychology!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!S Majeed!!SBLOCKS112!!None!!None!!None!!None!!35!!0
 PSYC!!385!!B!!Forensic Psychology!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!A Nazim!!EBLOCKE246!!None!!None!!None!!None!!35!!12
 PSYC!!390!!A!!Criminal Psychology!!3.00!!['T', 'R']!!14:00!!15:15!!S Majeed!!EBLOCKE230!!None!!None!!None!!None!!35!!0
-PSYC!!415!!A!!Res Meth in Psyc II!!3.00!!['T', 'R']!!15:30!!16:45!!S Jabeen!!SBLOCKS212!!None!!None!!None!!None!!35!!10
+PSYC!!415!!A!!Res Meth in Psyc II!!3.00!!['T', 'R']!!15:30!!16:45!!S Jabeen!!SBLOCKS212!!None!!None!!None!!None!!35!!9
 PSYC!!415!!B!!Res Meth in Psyc II!!3.00!!['T', 'R']!!09:30!!10:45!!M Niazi!!EBLOCKE246!!None!!None!!None!!None!!35!!0
 PSYC!!425!!A!!Sports Psychology!!3.00!!['T', 'R']!!15:30!!16:45!!M Niazi!!EBLOCKE330!!None!!None!!None!!None!!35!!35
 PSYC!!430!!A!!Health Psychology!!3.00!!['T', 'R']!!15:30!!16:45!!S Shahed!!EBLOCKE230!!None!!None!!None!!None!!35!!0
@@ -933,13 +935,13 @@ SOCL!!100!!F!!Intro to Sociology!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!TBD!!EBLO
 SOCL!!100!!G!!Intro to Sociology!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Amjad!!EBLOCKE228!!None!!None!!None!!None!!35!!0
 SOCL!!100!!H!!Intro to Sociology!!3.00!!['T', 'R']!!08:00!!09:15!!A Amjad!!EBLOCKE104!!None!!None!!None!!None!!35!!0
 SOCL!!104!!J!!Civics & Community!!2.00!!['M', 'W']!!11:00!!11:50!!S Athar!!EBLOCKE103!!None!!None!!None!!None!!35!!0
-SOCL!!150!!A!!Socl of Globalizati!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!S Shahid!!EBLOCKE104!!None!!None!!None!!None!!35!!2
-SOCL!!201!!A!!Soc. Research!!3.00!!['T', 'R']!!15:30!!16:45!!T Fatima!!EBLOCKE104!!None!!None!!None!!None!!30!!16
-SOCL!!220!!A!!Intr. to Criminology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!A Azeem!!SBLOCKS007!!None!!None!!None!!None!!30!!14
+SOCL!!150!!A!!Socl of Globalizati!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!S Shahid!!EBLOCKE104!!None!!None!!None!!None!!35!!3
+SOCL!!201!!A!!Soc. Research!!3.00!!['T', 'R']!!15:30!!16:45!!T Fatima!!EBLOCKE104!!None!!None!!None!!None!!30!!15
+SOCL!!220!!A!!Intr. to Criminology!!3.00!!['M', 'W', 'F']!!11:00!!11:50!!A Azeem!!SBLOCKS007!!None!!None!!None!!None!!30!!15
 SOCL!!223!!A!!Sociocultural Anthro!!3.00!!['T', 'R']!!09:30!!10:45!!S Shahid!!EBLOCKE104!!None!!None!!None!!None!!35!!18
 SOCL!!301!!A!!Theol Pers. in Socl.!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!A Yasir!!EBLOCKE104!!None!!None!!None!!None!!25!!4
 SOCL!!319!!A!!South Asian Language!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!S Rasheed!!EBLOCKE122!!None!!None!!None!!None!!35!!0
-SOCL!!335!!A!!Demography & Public!!3.00!!['T', 'R']!!12:30!!13:45!!T Ashraf!!EBLOCKE104!!None!!None!!None!!None!!35!!18
+SOCL!!335!!A!!Demography & Public!!3.00!!['T', 'R']!!12:30!!13:45!!T Ashraf!!EBLOCKE104!!None!!None!!None!!None!!35!!17
 SOCL!!350!!A!!Sociology of Develop!!3.00!!['T', 'R']!!09:30!!10:45!!A Azeem!!EBLOCKE103!!None!!None!!None!!None!!35!!26
 SOCL!!430!!A!!Socio-Consumption!!3.00!!['M', 'W', 'F']!!09:00!!09:50!!S Athar!!SBLOCKS007!!None!!None!!None!!None!!35!!20
 SOCL!!499!!A!!Senior Project!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!S Athar!!TBDTBD!!None!!None!!None!!None!!35!!31
@@ -999,7 +1001,7 @@ URDU!!101!!U!!Communicative Urdu!!3.00!!['M', 'W', 'F']!!16:00!!16:50!!Q Hayat!!
 URDU!!102!!A!!A Foundational Study of Iqbal!!3.00!!['M', 'W', 'F']!!12:00!!12:50!!A Virk!!EBLOCKE102!!None!!None!!None!!None!!35!!0
 URDU!!106!!A!!A Study of Manto!!3.00!!['M', 'W', 'F']!!15:00!!15:50!!Q Hayat!!SBLOCKS212!!None!!None!!None!!None!!35!!17
 URDU!!208!!A!!Script Wr in Urdu!!3.00!!['M', 'W', 'F']!!14:00!!14:50!!N Khokhar!!SBLOCKS212!!None!!None!!None!!None!!35!!32
-URDU!!209!!A!!Urdu and Media!!3.00!!['T', 'R']!!11:00!!12:15!!A Samuel!!EBLOCKE103!!None!!None!!None!!None!!35!!18
+URDU!!209!!A!!Urdu and Media!!3.00!!['T', 'R']!!11:00!!12:15!!A Samuel!!EBLOCKE103!!None!!None!!None!!None!!35!!17
 URDU!!499!!A!!Practical Research!!3.00!!['M', 'T', 'W', 'R', 'F']!!None!!None!!A Samuel!!TBDTBD!!None!!None!!None!!None!!35!!35
 URDU!!501!!A!!Pri. & App. of Res.!!3.00!!['M']!!16:00!!19:00!!N Jamal!!EBLOCKE101!!None!!None!!None!!None!!25!!11
 URDU!!502!!A!!Pri. & App. of Crit.!!3.00!!['T']!!16:00!!19:00!!N Jamal!!EBLOCKE101!!None!!None!!None!!None!!25!!11
